@@ -1,0 +1,38 @@
+# Samsung Galaxy A52 (SM-A525F / a52q)
+# Qualcomm Snapdragon 720G · Android 14 / One UI 6.x
+#
+# Apply Debloat & Restrictions:
+#   powershell -ExecutionPolicy Bypass -File devices\samsung-galaxy-a52\apply-debloat.ps1
+#
+# Restore:
+#   powershell -ExecutionPolicy Bypass -File devices\samsung-galaxy-a52\restore.ps1
+
+# ==============================================================================
+# 1. CLEAN UNINSTALLS FOR USER 0 (pm uninstall -k --user 0)
+# ==============================================================================
+
+# Lockscreen Ad & Story Scraper (Glance)
+com.samsung.android.dynamiclock           # Samsung Glance / Dynamic Lock Screen
+
+# Pre-installed Meta / Facebook Daemons
+com.facebook.services                     # Facebook background telemetry service
+com.facebook.system                       # Facebook background system installer
+com.facebook.appmanager                   # Facebook APK manager daemon
+
+# Bloatware & Partner Installers
+com.aura.oobe.samsung                     # IronSource Aura / AppCloud bloat installer
+
+# Analytics, Tracking & Telemetry
+com.samsung.android.rubin.app             # Samsung Customization Service (behavior logging)
+
+# Bixby Ecosystem (idle wake locks & voice listener)
+com.samsung.android.bixby.wakeup          # Bixby voice wakeup background daemon
+com.samsung.android.bixby.agent           # Bixby Agent
+com.samsung.android.app.settings.bixby    # Bixby Settings service
+com.samsung.android.bixbyvision.framework # Bixby Vision background framework
+
+# ==============================================================================
+# 2. NEUTERED VIA APPOPS (RUN_IN_BACKGROUND: ignore)
+# ==============================================================================
+# com.callapp.contacts                    # CallApp (Foreground allowed, background blocked)
+

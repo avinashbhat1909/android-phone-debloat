@@ -64,6 +64,8 @@ if ($model -match 'V2561' -or $device -match 'V2561' -or $model -match 'PD2458' 
     $matchedDirName = 'vivo-x200t'
 } elseif ($model -match 'M2012K11I' -or $device -match 'haydn' -or $model -match '11X') {
     $matchedDirName = 'xiaomi-mi-11x-pro'
+} elseif ($model -match 'SM-A525' -or $device -match 'a52q') {
+    $matchedDirName = 'samsung-galaxy-a52'
 }
 
 if ($matchedDirName) {

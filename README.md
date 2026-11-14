@@ -55,6 +55,7 @@ Most debloat guides either break core system components (like banking apps, came
 | :--- | :--- | :--- | :---: | :--- |
 | **Xiaomi Mi 11X Pro** (`M2012K11I` / `haydn_in`) | Qualcomm Snapdragon 888 5G | Android 14 / HyperOS 1.0 | **35 packages** | [View Profile](devices/xiaomi-mi-11x-pro/) |
 | **vivo X200T** (`V2561` / `PD2458F_EX`) | MediaTek Dimensity 9400 3nm | Android 16 / OriginOS 16 & FuntouchOS 16 | **16 packages** | [View Profile](devices/vivo-x200t/) |
+| **Samsung Galaxy A52** (`SM-A525F` / `a52q`) | Qualcomm Snapdragon 720G | Android 14 / One UI 6.x | **10 packages** | [View Profile](devices/samsung-galaxy-a52/) |
 
 *Have a different device? Check out [CONTRIBUTING.md](CONTRIBUTING.md) to add your model!*
 
@@ -116,6 +117,7 @@ powershell -ExecutionPolicy Bypass -File tools\detect-device.ps1 -Apply
 *Or run your device's dedicated script directly:*
 * **vivo X200T:** `powershell -ExecutionPolicy Bypass -File devices\vivo-x200t\apply-debloat.ps1`
 * **Xiaomi Mi 11X Pro:** `powershell -ExecutionPolicy Bypass -File devices\xiaomi-mi-11x-pro\apply-debloat.ps1`
+* **Samsung Galaxy A52:** `powershell -ExecutionPolicy Bypass -File devices\samsung-galaxy-a52\apply-debloat.ps1`
 
 ### Step 5: Enable AdGuard Private DNS
 Block in-app banner ads, popups, and background telemetry at the socket layer (0% battery drain):
